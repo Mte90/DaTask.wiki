@@ -18,8 +18,8 @@ Wp-OneAndDone have some advantages:
 * Custom task by community (editor roles)
 
 #How can an alternative respect to the original?
-Simple, whanever community probably have a wordpress blog, so they can turn their site in a [multisite](http://codex.wordpress.org/Create_A_Network) and add a new subdomain.
+Simple, whanever community probably have a wordpress blog, so they can turn their site in a [multisite](http://codex.wordpress.org/Create_A_Network) and add a new subdomain or use without the multisite.
 
 #How many plugin can use for reach the result?
-* Theme My Login for the frontend access and the profile pages
+* Search and Filter Ajax (maybe integrated)
 * Mozilla Persona (BrowserID) for login with Persona
