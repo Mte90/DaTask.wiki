@@ -17,9 +17,8 @@ Wp-OneAndDone have some advantages:
   * Integration with Persona with the Wordpress Plugin
 * Custom task by community (editor roles)
 
-#How can an alternative respect to the original?
+##How can an alternative respect to the original?
 Simple, whanever community probably have a wordpress blog, so they can turn their site in a [multisite](http://codex.wordpress.org/Create_A_Network) and add a new subdomain or use without the multisite.
 
-#How many plugin can use for reach the result?
-* Search and Filter Ajax (maybe integrated)
+##How many plugin can use for reach the result?
 * Mozilla Persona (BrowserID) for login with Persona
