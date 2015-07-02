@@ -25,5 +25,8 @@ Simple, whenever community probably have a wordpress blog, so they can turn thei
 ##How many plugin can use for reach the result?
 * Mozilla Persona (BrowserID) for login with Persona
 
+##Discussion
+Go to the [https://discourse.mozilla-community.org/t/wp-oneanddone-clone-for-wordpress/2315/2](discourse thread)!
+
 ##Roadmap
 Check the issues of this repo.
