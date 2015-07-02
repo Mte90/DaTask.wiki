@@ -22,3 +22,6 @@ Simple, whanever community probably have a wordpress blog, so they can turn thei
 
 ##How many plugin can use for reach the result?
 * Mozilla Persona (BrowserID) for login with Persona
+
+##Roadmap
+Check the issues of this repo
