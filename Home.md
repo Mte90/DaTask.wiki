@@ -1,13 +1,12 @@
-#Why WP-OneAndDone?
-
-The [original project](https://github.com/mozilla/oneanddone) of Mozilla have some problems:  
+#Why DaTask?
+DaTask is inspired from [oneanddone project](https://github.com/mozilla/oneanddone) of Mozilla that have some problems:  
 
 * Python (require a specific VPS)
 * No multilanguage or localizable
 * No easily customizable
 * No custom tasks by community
 
-Wp-OneAndDone have some advantages:
+DaTask have some advantages:
 
 * PHP (whatever hosting also cheap hosting)
 * Wordpress based:
@@ -17,7 +16,7 @@ Wp-OneAndDone have some advantages:
   * Integration with Persona with the Wordpress Plugin
 * Custom tasks by community (editor roles)
 
-Check the [FAQ](https://github.com/Mte90/WP-OneAndDone/wiki/FAQ)
+Check the [FAQ](https://github.com/Mte90/DaTask/wiki/FAQ)
 
 ##How can an alternative respect to the original?
 Simple, whenever community probably have a wordpress blog, so they can turn their site in a [multisite](http://codex.wordpress.org/Create_A_Network) and add a new subdomain or use without the multisite system.
